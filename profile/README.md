@@ -2,6 +2,10 @@
 
 Modern Linux server & VPS management platform built for speed, portability, and simplicity.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/781238a6-2c4e-453f-8f43-f764b05e55d0" alt="AYIPANEL Dashboard Preview" width="850" />
+</p>
+
 ---
 
 ### 🇮🇩 Bahasa Indonesia
